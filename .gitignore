@@ -62,3 +62,6 @@ next-env.d.ts
 /cursor-report
 
 /.playwright-mcp
+# Agent instruction files stay local
+CLAUDE.md
+AGENTS.md
